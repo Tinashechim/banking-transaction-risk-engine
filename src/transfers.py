@@ -17,7 +17,7 @@ def transfer_funds(from_account_id, to_account_id, amount, reference):
 
     result = run_with_retry(operation)
 
-    evaluate_transaction(amount, reference)
+    evaluate_transaction(amount, reference, from_account_id)
 
     return result
 

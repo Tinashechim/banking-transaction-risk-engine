@@ -1,3 +1,4 @@
+
 CREATE OR REPLACE FUNCTION banking.record_risk_event(
     p_risk_rule_id BIGINT,
     p_transaction_reference VARCHAR(50),
